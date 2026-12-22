@@ -18,7 +18,7 @@ This repository contains the analysis scripts used in a population genomics stud
 
 Start with the directory for the analysis you want to reproduce. Before running a script, check its expected inputs, file paths, and software requirements against the corresponding Methods section of the manuscript. Match isolate identifiers across sequence, genotype, and phenotype files, and use the sample set and input files specified for each analysis.
 
-The SNP-calling workflow uses the *M. incognita* WHF4-1 reference assembly (ASM3617294v1), NVIDIA Parabricks v4.0.1 for read alignment and per-isolate variant calling, and GLnexus v1.2.7 for joint genotyping.
+The SNP-calling workflow uses the *M. incognita* WHF4-1 reference assembly (Miv2), NVIDIA Parabricks v4.0.1 for read alignment and per-isolate variant calling, and GLnexus v1.2.7 for joint genotyping.
 
 The companion pipeline used to identify subgenomes and infer chromosome fusions is available in a separate repository: [PhaseSubGenome](https://github.com/dddai13/SiddiqueLab-PhaseSubGenome).
 
